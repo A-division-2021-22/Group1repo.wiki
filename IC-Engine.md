@@ -9,3 +9,4 @@
 |6.|What should be the thermodynamic cycle|Otto||YES|
 |7.|What should be the method of ignition?|Spark||YES|
 |8.|How should be the arrangement of engine cylinder?|Inline arrangement|YES|
+
