@@ -9,4 +9,8 @@
 |6.|What should be the thermodynamic cycle|Otto||YES|
 |7.|What should be the method of ignition?|Spark||YES|
 |8.|How should be the arrangement of engine cylinder?|Inline arrangement|YES|
+|9.|What should be the size of engine?|It should be 100CC|||yes|
+|10.|What kind of IC engine you require portable or stationary?|It shiould be portable||yes|
+|11.|How much engine can cost is it feasible or not?|2000-3500 INC(approx)|||yes|
+
 
