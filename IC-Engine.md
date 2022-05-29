@@ -25,9 +25,14 @@ KLE Tech University has IC ENGINE as a chapter in basic mechanical engineering (
 |-----|-------------------------------|-----------------------------------|
 |1.|Quick starter|
 |2.|Inlet-Outlet valves|
-|3.|Piston movement|
+|3.|smooth Piston movement|
 |4.|Gas exhaust|
 |5.|Regular cycle completed indicator|
-
+|6.|Indication how the power is transferred|
+|7.|Relative motions of pistons|
+|8.|Complete combustion|
+|9.|proper exhaustion system|
+|10.|RPM indicator after one cycle of 4 strokes are completed|
+|11.|air and fuel pressure controller|
 
 
