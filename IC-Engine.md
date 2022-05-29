@@ -19,3 +19,15 @@ KLE Tech University has IC ENGINE as a chapter in basic mechanical engineering (
 |15.|What should be the lifespan of engine?|It should be for 4-5 years|
 
 
+
+# Activity 1
+|Teams|Functions from User perspective|Functions from Designer perspective|
+|-----|-------------------------------|-----------------------------------|
+|1.|Quick starter|
+|2.|Inlet-Outlet valves|
+|3.|Piston movement|
+|4.|Gas exhaust|
+|5.|Regular cycle completed indicator|
+
+
+
