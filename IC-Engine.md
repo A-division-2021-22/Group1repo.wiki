@@ -10,8 +10,12 @@ KLE Tech University has IC ENGINE as a chapter in basic mechanical engineering (
 |6.|What should be the thermodynamic cycle|Otto||YES|
 |7.|What should be the method of ignition?|Spark||YES|
 |8.|How should be the arrangement of engine cylinder?|Inline arrangement|YES|
-|9.|What should be the size of engine?|It should be 100CC|||yes|
-|10.|What kind of IC engine you require portable or stationary?|It shiould be portable||yes|
-|11.|How much engine can cost is it feasible or not?|2000-3500 INC(approx)|||yes|
+|9.|What should be the size of engine?|It should be 100CC|||YES|
+|10.|What kind of IC engine you require portable or stationary?|It should be portable||YES|
+|11.|How much engine can cost is it feasible or not?|2000-3500 INC(approx)|||YES|
+|12.|How engine should be controlled automatic or semi automatic?|It should be semi automatic|YES|
+|13.|What extra features would you like to add to IC engine?|Should be controlled by smart phones/small pocket devices|
+|14.|What should be the engine power density and efficiency natural gas vs petroleum fuels which is better?|Natural gas has less desirable power than traditional fuels|
+|15.|What should be the lifespan of engine?|It should be for 4-5 years|
 
 
