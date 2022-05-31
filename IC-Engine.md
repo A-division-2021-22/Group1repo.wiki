@@ -35,6 +35,17 @@ KLE Tech University has IC ENGINE as a chapter in basic mechanical engineering (
 |10.|RPM indicator after one cycle of 4 strokes are completed|
 |11.|air and fuel pressure controller|
 
+#Identify the clients objectives
+
+|Sr no.|Objectives|
+|------|----------|
+|1.|I would prefer four stroke Engine|
+|2.|Engine should be automatic|
+|3.|Cilender arrengement should be in line|
+|4.|Engine should be portable|
+|5.|It should be controlled semi automatic|
+|6.|It should be controlled by Smartphones|
+
 
 
 
