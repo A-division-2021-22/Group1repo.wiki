@@ -20,20 +20,6 @@ KLE Tech University has IC ENGINE as a chapter in basic mechanical engineering (
 
 
 
-# Activity 1
-|Teams|Functions from User perspective|Functions from Designer perspective|
-|-----|-------------------------------|-----------------------------------|
-|1.|Quick starter|
-|2.|Inlet-Outlet valves|
-|3.|smooth Piston movement|
-|4.|Gas exhaust|
-|5.|Regular cycle completed indicator|
-|6.|Indication how the power is transferred|
-|7.|Relative motions of pistons|
-|8.|Complete combustion|
-|9.|proper exhaustion system|
-|10.|RPM indicator after one cycle of 4 strokes are completed|
-|11.|air and fuel pressure controller|
 
 #Identify the clients objectives
 
@@ -45,6 +31,13 @@ KLE Tech University has IC ENGINE as a chapter in basic mechanical engineering (
 |4.|Engine should be portable|
 |5.|It should be controlled semi automatic|
 |6.|It should be controlled by Smartphones|
+
+
+#Identify Constraints
+
+|Sr no.|Constraints|
+|------|-----------|
+|1.|
 
 
 
