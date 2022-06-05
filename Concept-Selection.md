@@ -1,8 +1,8 @@
 
 
-# 1. Reference
+## 1. Reference
 
-## Objective with Weightages are:
+## 2. bjectivee with Weightages are:
 |Aesthetic|05|
 |---------|--|
 |Ease to use|07|
@@ -11,7 +11,7 @@
 |Installation|06|
 |Space|06|
 
-## Pugh chart
+## 3. Pugh chart
 |Design objective|Weightage|X-Shaped|In-line|V-Shaped|W-Shaped|
 |----------------|---------|--------|-------|--------|--------|
 |Aesthetics|05|
