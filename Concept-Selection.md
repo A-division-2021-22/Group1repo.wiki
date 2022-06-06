@@ -17,13 +17,13 @@
 |Design objective|Weightage|X-Shaped|In-line|V-Shaped|W-Shaped|
 |----------------|---------|--------|-------|--------|--------|
 |Aesthetics|05|+|Datum|++|+|
-|Ease of use|07|-|Datum|+|+|
+|Ease of use|07|+|Datum|+|+|
 |Cost|06|-|Datum|-|-|
 |Maintenance|06|+|Datum|-|--|
 |Installation|06|-|Datum|+|-|
 |Space|06|--|Datum|-|+|
-|Score (+)||||23|18|
-|Score (-)||||18|24|
-|Total||||5|-6|
+|Score (+)||18||23|18|
+|Score (-)||24||18|24|
+|Total||-6||5|-6|
 
 
