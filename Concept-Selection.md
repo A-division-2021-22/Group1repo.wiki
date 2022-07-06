@@ -1,8 +1,8 @@
 
 
 ## 1. Reference
-## INLINE-ARRANGEMENT OF IC ENGINE MODEL
-<img src="https://raw.githubusercontent.com/A-division-2021-22/Group1repo/ab827acf830eb78527808c9a6dce72eb8d718765/CONCEPT%20IN%20LINE%20IC.jpg" width=900 hieght=900>
+## V-SHAPED-ARRANGEMENT OF IC ENGINE MODEL
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group1repo/97b319405f94748dce36329d45c5fbee268b16f8/V%20SHAPPED%20IC%20ENGINE.jpeg" width=900 hieght=900>
 
 ## 2. Objective with Weightages are:
 |Aesthetic|05|
