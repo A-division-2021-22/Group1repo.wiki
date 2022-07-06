@@ -14,7 +14,7 @@
 |Space|06|
 
 ## 3. Pugh chart
-|Design objective|Weightage|X-Shaped|In-line|V-Shaped|W-Shaped|
+|Design objective|Weightage|X-Shaped|V-Shaped|In-Line|W-Shaped|
 |----------------|---------|--------|-------|--------|--------|
 |Aesthetics|05|+|Datum|++|++|
 |Ease of use|07|+|Datum|+|+|
@@ -22,8 +22,8 @@
 |Maintenance|06|+|Datum|-|--|
 |Installation|06|-|Datum|+|-|
 |Space|06|--|Datum|-|+|
-|Score (+)||18||23|23|
-|Score (-)||24||18|24|
-|Total||-6||5|-1|
+|Score (+)||18|0|23|23|
+|Score (-)||24|0|18|24|
+|Total||-6|0|5|-1|
 
 
