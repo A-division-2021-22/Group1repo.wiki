@@ -4,7 +4,7 @@
 ## V-SHAPED-ARRANGEMENT OF IC ENGINE MODEL
 <img src="https://raw.githubusercontent.com/A-division-2021-22/Group1repo/97b319405f94748dce36329d45c5fbee268b16f8/V%20SHAPPED%20IC%20ENGINE.jpeg" width=900 hieght=900>
 
-## 2. Objective with Weightages are:
+## 2. Objective with Weightages:
 |Aesthetic|05|
 |---------|--|
 |Ease to use|07|
