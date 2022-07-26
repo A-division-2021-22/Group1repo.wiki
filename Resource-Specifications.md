@@ -12,3 +12,6 @@ Material Required
 3. Actuator :.  
 • DC Motor of 12 V with current of 300 mA. 
  • Number of DC Motor required =2
+
+Load calculation
+Total Volume of Connecting Rod i.e.,[Material Acrylic sheet]
