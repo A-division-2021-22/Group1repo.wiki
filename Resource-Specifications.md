@@ -14,4 +14,6 @@ Material Required
  • Number of DC Motor required =2
 
 Load calculation
+
 Total Volume of Connecting Rod i.e.,[Material Acrylic sheet]
+Density=
