@@ -19,36 +19,67 @@ Material Required
 
 Density=1.18g/cm^3
 
-Volume=13250.4167 cm^3
+Volume=13250.4167cm^3
 
-Mass=0.157 kg
+Mass=0.157kg
 
 ### Connecting rod cap
 
-Volume=8083.7017 cm^3
+Volume=8083.7017cm^3
 
-Mass=0.096 kg
+Mass=0.096kg
 
 ### Crankshaft
 
-Volume=667.489 cm^3
+Volume=667.489cm^3
 
-Mass=5.053 kg
+Mass=5.053kg
 
 ### Piston
 
-Volume=13320.27 cm^3
+Volume=13320.27cm^3
 
-Mass=0.158 kg
+Mass=0.158kg
 
 ### Wheel
 
-Volume=434086.46 cm^3
+Volume=434086.46cm^3
 
-Mass=3327.0560 kg
+Mass=3327.0560kg
 
 ### Rod
 
-Volume=16.387 cm^3
+Volume=16.387cm^3
 
-Mass=0.0875 kg
+Mass=0.0875kg
+
+### Total Mass
+ => 0.157+0.096+5.053+0.158+3327.0560+0.0875
+
+ Total Mass =337.6075kg
+
+LSM=Total mass/2
+
+   => 337.6075/2
+
+LSM=168.80375kg
+
+### Torque
+
+Radius of DC motor=2.5cm
+
+Coefficient of friction=0.85
+
+Friction=LSM*Coefficient of friction
+        =168.80375*
+        =
+
+Torque=Friction*radius
+      =*2.5
+      =kgcm
+
+Here, Factor of safety[FOS]=1.5
+=> Torque=*1.5
+         =kgcm
+
+
