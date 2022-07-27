@@ -13,7 +13,36 @@ Material Required
 • DC Motor of 12 V with current of 300 mA. 
  • Number of DC Motor required =2
 
-Load calculation
+## Load calculation
 
-Total Volume of Connecting Rod i.e.,[Material Acrylic sheet]
-Density=
+### Connecting Rod i.e.,[Material Acrylic sheet]
+
+Density=1.18g/cm^3
+
+Volume=13250.4167 cm^3
+
+Mass=0.157 kg
+
+### Connecting rod cap
+
+Volume=8083.7017 cm^3
+
+Mass=0.096 kg
+
+### Crankshaft
+
+Volume=667.489 cm^3
+
+Mass=5.053 kg
+
+### Piston
+
+Volume=13320.27 cm^3
+
+Mass=0.158 kg
+
+### Wheel
+
+Volume=434086.46 cm^3
+
+Mass=3327.0560 kg
