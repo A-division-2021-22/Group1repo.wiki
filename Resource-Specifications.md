@@ -70,16 +70,22 @@ Radius of DC motor=2.5cm
 
 Coefficient of friction=0.85
 
-Friction=LSM*Coefficient of friction
+Friction=LSM*coeffient of friction
+
         =168.80375*
+
         =
 
 Torque=Friction*radius
+
       =*2.5
+
       =kgcm
 
 Here, Factor of safety[FOS]=1.5
+
 => Torque=*1.5
+
          =kgcm
 
 
