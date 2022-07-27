@@ -49,4 +49,6 @@ Mass=3327.0560 kg
 
 ### Rod
 
-Volume=
+Volume=16.387 cm^3
+
+Mass=0.0875 kg
