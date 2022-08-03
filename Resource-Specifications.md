@@ -68,9 +68,9 @@ LSM=168.80375kg
 
 Radius of DC motor=2.5cm
 
-Coefficient of friction=0.85
+Coefficient of friction=0.4
 
-Friction=LSM*coeffient of friction
+Friction=LSM*coefficient of friction
 
         =168.80375*0.4
 
@@ -87,5 +87,12 @@ Here, Factor of safety[FOS]=1.5
 => Torque=67.5215*1.5
 
          =101.28225kgcm
+
+## Power calculation
+
+|5 Volt|12 Volt|
+|------|-------|
+|Arduino*1|
+
 
 
