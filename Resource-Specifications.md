@@ -72,20 +72,20 @@ Coefficient of friction=0.85
 
 Friction=LSM*coeffient of friction
 
-        =168.80375*
+        =168.80375*0.4
 
-        =
+        =67.5215
 
 Torque=Friction*radius
 
-      =*2.5
+      =67.5215*2.5
 
-      =kgcm
+      =168.80375kgcm
 
 Here, Factor of safety[FOS]=1.5
 
-=> Torque=*1.5
+=> Torque=67.5215*1.5
 
-         =kgcm
+         =101.28225kgcm
 
 
