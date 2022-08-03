@@ -74,7 +74,7 @@ Friction=LSM*coeffient of friction
 
         =168.80375*0.4
 
-        =67.5215
+        =67.5215kg
 
 Torque=Friction*radius
 
