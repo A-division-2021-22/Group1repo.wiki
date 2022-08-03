@@ -11,7 +11,7 @@ Material Required
 
 3. Actuator :.  
 • DC Motor of 12 V with current of 300 mA. 
- • Number of DC Motor required =2
+ • Number of DC Motor required =1
 
 ## Load calculation
 
@@ -19,54 +19,58 @@ Material Required
 
 Density=1.18g/cm^3
 
-Volume=13250.4167cm^3
+Volume=132.504cm^3
 
 Mass=0.157kg
 
 ### Connecting rod cap
 
-Volume=8083.7017cm^3
+Volume=80.837017cm^3
 
 Mass=0.096kg
 
 ### Crankshaft
 
-Volume=667.489cm^3
+Volume=
 
-Mass=5.053kg
+Mass=
 
 ### Piston
 
-Volume=13320.27cm^3
+Volume=133.202cm^3
 
 Mass=0.158kg
 
 ### Wheel
 
-Volume=434086.46cm^3
+Volume=21.73194cm^3
 
-Mass=3327.0560kg
+Mass=0.0258kg
 
-### Rod
+### Nylon Rod
 
-Volume=16.387cm^3
+Volume=73.594cm^3
 
-Mass=0.0875kg
+Mass=0.0826kg
+
+### Piston cap
+
+Volume=28.875cm^3
+
+Mass=0.0376kg
 
 ### Total Mass
- => 0.157+0.096+5.053+0.158+3327.0560+0.0875
+ => 
 
  Total Mass =337.6075kg
 
-LSM=Total mass/2
+LSM=Total mass/1
+LSM=337.6075kg
 
-   => 337.6075/2
-
-LSM=168.80375kg
 
 ### Torque
 
-Radius of DC motor=2.5cm
+Radius of Nylon Rod= 5.05mm
 
 Coefficient of friction=0.4
 
