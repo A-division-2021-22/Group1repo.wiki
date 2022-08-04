@@ -31,9 +31,9 @@ Mass=0.096kg
 
 ### Crankshaft
 
-Volume=
+Volume=134.721cm^3
 
-Mass=
+Mass=0.15763kg
 
 ### Piston
 
@@ -60,12 +60,12 @@ Volume=28.875cm^3
 Mass=0.0376kg
 
 ### Total Mass
- => 
+ => 0.157+0.096+0.15763+0.158+0.0258+0.0826+0.0376
 
- Total Mass =337.6075kg
+ Total Mass =0.7146kg
 
 LSM=Total mass/1
-LSM=337.6075kg
+LSM=0.7146kg
 
 
 ### Torque
@@ -76,21 +76,21 @@ Coefficient of friction=0.4
 
 Friction=LSM*coefficient of friction
 
-        =168.80375*0.4
+        =0.7146*0.4
 
-        =67.5215kg
+        =0.2858kg
 
 Torque=Friction*radius
 
-      =67.5215*2.5
+      =0.2858*5.05
 
-      =168.80375kgcm
+      =1.4432kgcm
 
 Here, Factor of safety[FOS]=1.5
 
-=> Torque=67.5215*1.5
+=> Torque=0.2858*1.5
 
-         =101.28225kgcm
+         =0.4287kgcm
 
 ## Power calculation
 
