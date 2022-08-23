@@ -19,53 +19,53 @@ Material Required
 
 Density=1.18g/cm^3
 
-Volume=132.504cm^3
+Volume=162.504cm^3
 
-Mass=0.157kg
+Mass=0.25kg
 
 ### Connecting rod cap
 
-Volume=80.837017cm^3
+Volume=101.837017cm^3
 
-Mass=0.096kg
+Mass=0.15kg
 
 ### Crankshaft
 
-Volume=134.721cm^3
+Volume=159.721cm^3
 
-Mass=0.15763kg
+Mass=0.39kg
 
 ### Piston
 
-Volume=133.202cm^3
+Volume=173.202cm^3
 
-Mass=0.158kg
+Mass=0.518kg
 
 ### Wheel
 
 Volume=21.73194cm^3
 
-Mass=0.0258kg
+Mass=0.18kg
 
 ### Nylon Rod
 
-Volume=73.594cm^3
+Volume=93.594cm^3
 
-Mass=0.0826kg
+Mass=0.47kg
 
 ### Piston cap
 
-Volume=28.875cm^3
+Volume=48.875cm^3
 
-Mass=0.0376kg
+Mass=0.53kg
 
 ### Total Mass
- => 0.157+0.096+0.15763+0.158+0.0258+0.0826+0.0376
+ => 0.25+0.15+0.39+0.51+0.18+0.47+0.53
 
- Total Mass =0.7146kg
+ Total Mass =2.48kg
 
 LSM=Total mass/1
-LSM=0.7146kg
+LSM=2.48
 
 
 ### Torque
