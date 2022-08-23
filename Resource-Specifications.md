@@ -21,74 +21,74 @@ Density=1.18g/cm^3
 
 Volume=162.504cm^3
 
-Mass=0.25kg
+Mass=0.32kg
 
 ### Connecting rod cap
 
 Volume=101.837017cm^3
 
-Mass=0.15kg
+Mass=0.19kg
 
 ### Crankshaft
 
 Volume=159.721cm^3
 
-Mass=0.39kg
+Mass=0.46kg
 
 ### Piston
 
 Volume=173.202cm^3
 
-Mass=0.518kg
+Mass=0.418kg
 
 ### Wheel
 
 Volume=21.73194cm^3
 
-Mass=0.18kg
+Mass=0.17kg
 
 ### Nylon Rod
 
 Volume=93.594cm^3
 
-Mass=0.47kg
+Mass=0.389kg
 
 ### Piston cap
 
 Volume=48.875cm^3
 
-Mass=0.53kg
+Mass=0.489kg
 
 ### Total Mass
- => 0.25+0.15+0.39+0.51+0.18+0.47+0.53
+ => 0.32+0.19+0.46+0.418+0.17+0.389+0.489
 
- Total Mass =2.48kg
+ Total Mass =2.436kg
 
 LSM=Total mass/1
-LSM=2.48
+LSM=2.436kg
 
 
 ### Torque
 
-Radius of Nylon Rod= 5.05mm
+Radius of Nylon Rod= 5.05mm=0.505cm
 
 Coefficient of friction=0.4
 
 Friction=LSM*coefficient of friction
 
-        =0.7146*0.4
+        =2.436*0.4
 
-        =0.2858kg
+        =0.9744kg
 
 Torque=Friction*radius
 
-      =0.2858*0.505
+      =0.9744*0.505
 
-      =0.14432kgcm
+      =0.4920kgcm
 
 Here, Factor of safety[FOS]=1.5
 
-=> Torque=0.2858*1.5
+=> Torque=0.9744*1.5
 
          =0.4287kgcm
 
@@ -99,9 +99,9 @@ Here, Factor of safety[FOS]=1.5
 |Arduino*1|12v,60 rpm|
 |Actuator*1|Motor DC*1|
 |200 mA+100mA|300mA*1|
-|300mA|
-|300*FOS|
-|300*1.5|
+|300mA|300mA|
+|300*FOS|300*FOS|
+|300*1.5|300*1.5|
 |450 mA @5v|450 mA @12v|
 
 
