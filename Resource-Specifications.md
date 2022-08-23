@@ -96,7 +96,6 @@ Here, Factor of safety[FOS]=1.5
 
 |5 Volt|12 Volt|
 |------|-------|
-
 |Arduino*1|12v,60 rpm|
 |Actuator*1|Motor DC*1|
 |200 mA+100mA|300mA*1|
