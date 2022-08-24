@@ -15,80 +15,107 @@ Material Required
 
 ## Load calculation
 
-### Connecting Rod i.e.,[Material Acrylic sheet]
+Density of Acrylic=1.18g/cm^3
+Density of Plywood=0.55g/cm^3
+Density of PVC=1.38g/cm^3
+Density of Nylon=1.16g/cm^3
 
-Density=1.18g/cm^3
+### Side plates i.e.,[Material Acrylic sheet]
 
-Volume=162.504cm^3
+Volume=871.5cm^3
 
-Mass=0.32kg
+Mass=1.02kg
 
-### Connecting rod cap
+### Acrylic base
 
-Volume=101.837017cm^3
+Volume=270cm^3
 
-Mass=0.19kg
+Mass=0.31kg
 
 ### Crankshaft
 
-Volume=159.721cm^3
+Volume=245.6cm^3
 
-Mass=0.46kg
+Mass=0.287kg
 
 ### Piston
 
-Volume=173.202cm^3
+Volume=508.92cm^3
 
-Mass=0.418kg
+Mass=0.6kg
 
-### Wheel
+### Small Pulley
 
-Volume=21.73194cm^3
+Volume=98.9601cm^3
 
-Mass=0.17kg
+Mass=0.116kg
 
-### Nylon Rod
+### Large Pulley
 
-Volume=93.594cm^3
+Volume=292.691
 
-Mass=0.389kg
+Mass=0.34kg
 
-### Piston cap
+### Upper scale
 
-Volume=48.875cm^3
+Volume=64cm^3
 
-Mass=0.489kg
+Mass=0.07552kg
+
+### Nylon long rod
+
+Volume=61.5cm^3
+
+Mass=0.071kg
+
+### Model Base (Material Plywood)
+
+Volume=1007cm^3
+
+Mass=0.55kg
+
+### Motor base
+
+Volume=270cm^3
+
+Mass=0.14kg
+
+### Cylinder (Material PVC)
+
+Volume=1320.64cm^3
+
+Mass=1.8kg
 
 ### Total Mass
- => 0.32+0.19+0.46+0.418+0.17+0.389+0.489
+ => 0.31+1.02+0.55+0.14+0.071+0.116+0.34+0.0755+0.6+1.8+0.27
 
- Total Mass =2.436kg
+ Total Mass =5.29kg
 
 LSM=Total mass/1
-LSM=2.436kg
+LSM=5.29kg
 
 
 ### Torque
 
-Radius of Nylon Rod= 5.05mm=0.505cm
+Radius from centre=7.5*4=30cm
 
 Coefficient of friction=0.4
 
 Friction=LSM*coefficient of friction
 
-        =2.436*0.4
+        =5.29*0.4
 
-        =0.9744kg
+        =2.116kg
 
 Torque=Friction*radius
 
-      =0.9744*0.505
+      =2.116*30
 
-      =0.4920kgcm
+      =63.48kgcm
 
 Here, Factor of safety[FOS]=1.5
 
-=> Torque=0.9744*1.5
+=> Torque=*1.5
 
          =0.4287kgcm
 
