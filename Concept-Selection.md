@@ -26,4 +26,4 @@
 |Score (-)||24|0|18|24|
 |Total||-6|0|5|-1|
 
-Here Inline concept has good total points in all aspects, hence we select Inline concept for our Model.
+Here Inline concept has good total points in all aspects, hence we select Inline concept as our Model.
