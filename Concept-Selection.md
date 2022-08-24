@@ -25,22 +25,3 @@
 |Score (+)||18|0|23|23|
 |Score (-)||24|0|18|24|
 |Total||-6|0|5|-1|
-
-## 4.Interaction Details
-|Sub-System 1|Sub-System 2|Sub-System 3|
-|-------------|-----------|------------|
-|Data Interaction|||
-|Spatial Interaction|||
-|Energy Interaction|||
-
-|Sub-System 2|Sub-System 1|Sub-System 3|
-|-------------|-----------|------------|
-|Data Interaction|||
-|Spatial Interaction|||
-|Energy Interaction|||
-
-|Sub-System 3|Sub-System 2|Sub-System 1|
-|-------------|-----------|------------|
-|Data Interaction|||
-|Spatial Interaction|||
-|Energy Interaction|||
