@@ -16,108 +16,73 @@ Material Required
 ## Load calculation
 
 Density of Acrylic=1.18g/cm^3
-Density of Plywood=0.55g/cm^3
+
 Density of PVC=1.38g/cm^3
-Density of Nylon=1.16g/cm^3
-
-### Side plates i.e.,[Material Acrylic sheet]
-
-Volume=871.5cm^3
-
-Mass=1.02kg
-
-### Acrylic base
-
-Volume=270cm^3
-
-Mass=0.31kg
 
 ### Crankshaft
 
-Volume=245.6cm^3
+Volume=240.6cm^3
 
-Mass=0.287kg
+Mass=0.2kg
 
 ### Piston
 
-Volume=508.92cm^3
+Volume=501.92cm^3
 
-Mass=0.6kg
+Mass=0.49kg
 
 ### Small Pulley
 
-Volume=98.9601cm^3
+Volume=91.9601cm^3
 
-Mass=0.116kg
+Mass=0.09kg
 
 ### Large Pulley
 
-Volume=292.691
+Volume=283.691
 
-Mass=0.34kg
-
-### Upper scale
-
-Volume=64cm^3
-
-Mass=0.07552kg
-
-### Nylon long rod
-
-Volume=61.5cm^3
-
-Mass=0.071kg
-
-### Model Base (Material Plywood)
-
-Volume=1007cm^3
-
-Mass=0.55kg
-
-### Motor base
-
-Volume=270cm^3
-
-Mass=0.14kg
+Mass=0.31kg
 
 ### Cylinder (Material PVC)
 
-Volume=1320.64cm^3
+Volume=1156.64cm^3
 
-Mass=1.8kg
+Mass=0.83kg
 
 ### Total Mass
- => 0.31+1.02+0.55+0.14+0.071+0.116+0.34+0.0755+0.6+1.8+0.27
+ => 0.2+0.49+0.09+0.3+0.83
 
- Total Mass =5.29kg
+ Total Mass =1.92kg
 
 LSM=Total mass/1
-LSM=5.29kg
+LSM=1.92kg
 
 
 ### Torque
 
-Radius from centre=7.5*4=30cm
+Radius from center=3.3cm
 
 Coefficient of friction=0.4
 
 Friction=LSM*coefficient of friction
 
-        =5.29*0.4
+        =1.92*0.4
 
-        =2.116kg
+        =0.74kg
 
 Torque=Friction*radius
 
-      =2.116*30
+      =0.74*3.3
 
-      =63.48kgcm
+      =2.43kgcm
 
 Here, Factor of safety[FOS]=1.5
 
-=> Torque=*1.5
+=> Torque=Torque*1.5
 
-         =0.4287kgcm
+         =3.64kgcm
+
+therefore, We require 1 dc motor of 60rpm.
 
 ## Power calculation
 
