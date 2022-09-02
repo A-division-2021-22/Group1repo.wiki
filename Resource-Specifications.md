@@ -39,7 +39,7 @@ Mass=0.09kg
 
 ### Large Pulley
 
-Volume=283.691
+Volume=283.691cm^3
 
 Mass=0.31kg
 
