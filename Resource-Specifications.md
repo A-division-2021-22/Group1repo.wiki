@@ -5,7 +5,7 @@ Material Required
 • Density p-1.15-1.19 g/cm³
 
 2. Material used to perform piston cycle:.  
-• Plastic   
+• Acrylic and PVC.  
 • Number of piston required=4.   
 • Density of plastic p= 0.92-0.94 g/cm³
 
